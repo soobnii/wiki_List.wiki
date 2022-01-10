@@ -1,1 +1,1 @@
-Welcome to the wiki_List wiki!
+우측 리스트 참조
