@@ -1,4 +1,3 @@
-### chocolatey 활용
 
 #### chocolatey 로 docker 설치 (virtualbox 설치)
 
